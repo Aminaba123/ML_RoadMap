@@ -123,6 +123,37 @@ https://www.youtube.com/watch?v=dHFl0pUVDUY&list=PLp-0K3kfddPwarejN0RmVerKwkwgyv
 
 ###############
 
+## Math
+
+##############
+
+math for deep learning
+
+https://www.youtube.com/watch?v=gq0m_2Glz0g&list=PL05umP7R6ij0bo4UtMdzEJ6TiLOqj4ZCm
+
+Math for MK
+
+https://www.youtube.com/watch?v=PZwxF59DhYA&list=PL05umP7R6ij1a6KdEy8PVE9zoCv6SlHRS
+
+Book
+
+https://mml-book.github.io/
+
+https://github.com/mml-book/mml-book.github.io/blob/master/book/mml-book_printed.pdf
+
+https://course.ccs.neu.edu/ds4420/readings/mml-book.pdf
+
+Statistics Fundamnetal 
+
+https://www.classcentral.com/classroom/youtube-statistics-fundamentals-45654
+
+Baysin Probebility 
+
+https://www.youtube.com/watch?v=P_og8H-VkIY&list=PLwJRxp3blEvZ8AKMXOy0fc0cqT61GsKCG
+
+
+###############
+
 Projects 
 
 ##############
