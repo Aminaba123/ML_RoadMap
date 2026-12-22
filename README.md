@@ -1,5 +1,21 @@
 # ML_RoadMap
 
+## Youtube 
+
+https://www.youtube.com/@DataTalksClub/playlists
+
+(ML , DL) https://www.youtube.com/watch?v=19a_MTJX14g&list=PL2GWo47BFyUNeLIH127rVovSqKFm1rk07&index=17
+
+(ML) https://www.youtube.com/watch?v=_21o_ylL0q4&list=PLl8OlHZGYOQ7bkVbuRthEsaLr7bONzbXS&index=17
+
+Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer (https://www.youtube.com/watch?v=sVcwVQRHIc8)
+
+prompting techniques ()
+
+## LLM 
+
+AI-Engineer-Core-Track-LLM-Engineering-RAG-QLoRA-Agents-llm_engineering
+
 ## AI Engineer
 
 https://aiengineeringfromscratch.com/lesson?path=phases/01-math-foundations/01-linear-algebra-intuition
@@ -11,6 +27,12 @@ https://stanford.edu/~shervine/teaching/cs-221/
 ## ML from scratch 
 
 https://github.com/eriklindernoren/ML-From-Scratch/tree/master/mlfromscratch
+
+( ML 5780) https://www.cs.cornell.edu/courses/cs4780/2024sp/#Assignments
+
+( assignmnet 5740 ) https://github.com/gabrielesavethekiwi/CS-5780---Intro-to-Machine-Learning-/tree/main/CS5780
+
+
 
 ## Machine Learning with PyTorch and Scikit-Learn Book
 
@@ -174,6 +196,8 @@ https://github.com/rashijain/Recruit-Restaurant-Visitor-Forecasting/tree/master
 MLops
 
 ##############
+
+Recommender Systems ---> https://github.com/NadiaVoloshyna/recommender-system/tree/main
 
 https://github.com/PacktPublishing/EngineeringMLOps/tree/master
 
