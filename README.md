@@ -1,5 +1,29 @@
 # ML_RoadMap
 
+## Courses
+
+( Deep Learning UC Berkeley STAT-157 2019 )https://www.youtube.com/playlist?list=PLZSO_6-bSqHQHBCoGaObUljoXAyyqhpFW
+
+https://c.d2l.ai/berkeley-stat-157/homework.html
+
+( Matrix Methods in Machine Learning ) https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/resources/lecture-32-imagenet-is-a-cnn-the-convolution-rule/
+
+( Cornel ) https://www.cs.cornell.edu/courses/cs4780/2018fa/page18/
+
+( Cornell ) https://www.cs.cornell.edu/courses/cs4780/2024sp/#Assignments
+
+( Cornell ) https://github.com/gabrielesavethekiwi/CS-5780---Intro-to-Machine-Learning-/tree/main
+
+( Introductionn to Deep Learning ) https://www.youtube.com/watch?v=S2k8ZlLXprE&list=PLTBdjV_4f-ELogYWarzlBJCjXmCkARovk&index=12
+
+( LLM Sharif University)
+
+## Books 
+
+https://github.com/AllenDowney/ThinkStats2/tree/master
+
+
+
 ## Youtube 
 
 https://www.youtube.com/@DataTalksClub/playlists
