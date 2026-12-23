@@ -14,6 +14,7 @@ Code Repository for Machine Learning with PyTorch and Scikit-Learn) https://gith
 
 (Understanding Deep Learning - Simon J.D. Prince) https://github.com/udlbook/udlbook/tree/main
 
+Python implementations of the algorithms of Russell and Norvig's "Artificial Intelligence: A Modern Approach" https://github.com/aimacode/aima-python/tree/master
 
 ## Courses
 
