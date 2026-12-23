@@ -14,7 +14,9 @@ prompting techniques ()
 
 ## LLM 
 
-AI-Engineer-Core-Track-LLM-Engineering-RAG-QLoRA-Agents-llm_engineering
+AI-Engineer-Core-Track-LLM-Engineering-RAG-QLoRA-Agents-llm_engineering (https://github.com/ghourimartin/AI-Engineer-Core-Track-LLM-Engineering-RAG-QLoRA-Agents-llm_engineering/tree/main)
+
+https://github.com/Maagztech/AI-Engineer-core-LLM/tree/main
 
 ## AI Engineer
 
