@@ -1,6 +1,23 @@
 # ML_RoadMap
 
+## Learning by projects
+
+Ai Engineering From Scratch ( https://github.com/rohitg00/ai-engineering-from-scratch)
+
+(pytorch-transformer-from-scratch Sharif) https://github.com/msmrexe/pytorch-transformer-from-scratch/tree/main
+
+Introduction to Machine Learning (https://github.com/SharifiZarchi/Introduction_to_Machine_Learning/tree/main)
+
+( Rag From Scratch) https://github.com/pguso/rag-from-scratch/tree/main
+
+Code Repository for Machine Learning with PyTorch and Scikit-Learn) https://github.com/rasbt/machine-learning-book/tree/main
+
+(Understanding Deep Learning - Simon J.D. Prince) https://github.com/udlbook/udlbook/tree/main
+
+
 ## Courses
+
+Hugging face Agent Course ( https://github.com/huggingface/agents-course)
 
 ( Deep Learning UC Berkeley STAT-157 2019 )https://www.youtube.com/playlist?list=PLZSO_6-bSqHQHBCoGaObUljoXAyyqhpFW
 
@@ -16,12 +33,13 @@ https://c.d2l.ai/berkeley-stat-157/homework.html
 
 ( Introductionn to Deep Learning ) https://www.youtube.com/watch?v=S2k8ZlLXprE&list=PLTBdjV_4f-ELogYWarzlBJCjXmCkARovk&index=12
 
-( LLM Sharif University)
+
 
 ## Books 
 
 https://github.com/AllenDowney/ThinkStats2/tree/master
 
+https://github.com/rasbt/machine-learning-book/tree/main
 
 
 ## Youtube 
